@@ -1,7 +1,4 @@
-<a href="https://vorabion.com"><picture>
-  <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
-  <img src="./assets/hero.svg" width="100%" alt="Abhay Dwivedi, founder of VORABION, an independent software studio in Delhi building custom web, mobile, SaaS and AI software.">
-</picture></a>
+<p><a href="https://vorabion.com"><picture><source media="(max-width: 600px)" srcset="./assets/vorabion-hero-mobile.svg"><img src="./assets/vorabion-hero.svg" width="100%" alt="Abhay Dwivedi, founder of VORABION, an independent software studio in Delhi building custom web, mobile, SaaS and AI software."></picture></a></p>
 
 I run [**VORABION**](https://vorabion.com), an independent digital studio. We take a product from first conversation to launch in fixed milestones, and the client owns the code at the end. I'm a full stack developer myself, working mostly in PHP, Laravel and the MERN stack.
 
